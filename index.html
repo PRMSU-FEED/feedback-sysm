@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRMSU Anonymous Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <div class="logo-title">
+      <img src="logo.png" alt="PRMSU Logo" class="logo">
+      <h1>PRMSU ANONYMOUS FEEDBACK</h1>
+    </div>
+  </header>
+
+  
+  <main>
+    
+    <section class="welcome-section">
+      <h2>Welcome to the Anonymous Feedback and Suggestion System</h2>
+      <p>
+        This platform allows students, faculty, and staff to share their <b>suggestions, complaints, and other concerns</b> anonymously.  
+        Your input helps us improve our school environment and services.
+      </p>
+      <div class="banner-container">
+  <img src="banner.png" alt="Feedback Banner" class="banner">
+</div>
+    </section>
+
+    
+    <section class="form-section">
+      <h3>Submit Your Feedback</h3>
+      <form id="feedbackForm">
+        <label for="category">Category:</label>
+        <select id="category" required>
+          <option value="">--Select--</option>
+          <option value="Suggestion">Suggestion</option>
+          <option value="Complaint">Complaint</option>
+          <option value="Others">Others</option>
+        </select>
+
+        <label for="message">Your Feedback:</label>
+        <textarea id="message" rows="4" placeholder="Write your feedback here..." required></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    
+    <section class="admin-login">
+      <div class="login-box">
+        <h3>Admin Login</h3>
+        <input type="text" id="adminUsername" placeholder="Enter Username">
+        <input type="password" id="adminPassword" placeholder="Enter Password">
+        <button onclick="loginAdmin()">Login</button>
+        <button onclick="logoutAdmin()">Logout</button>
+      </div>
+    </section>
+
+    
+    <section id="recentSection" class="hidden">
+      <h3>Recent Suggestions</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Message</th>
+            <th>Submitted At</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="suggestionTable"></tbody>
+      </table>
+      <button onclick="clearAll()">Clear All</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

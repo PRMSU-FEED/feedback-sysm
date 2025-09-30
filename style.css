@@ -1,0 +1,173 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fffacd; 
+  color: #222;
+  text-align: center;
+}
+
+
+header {
+  background: #004080; 
+  padding: 15px 30px;
+  color: white;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 60px;
+}
+
+header h1 {
+  font-size: 22px;
+  margin: 0;
+  color: #FFD700;
+}
+
+.welcome-section {
+  padding: 40px 20px;
+}
+
+.welcome-section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #004080;
+  font-weight: bold;
+}
+
+.welcome-section p {
+  font-size: 18px;
+  max-width: 800px;
+  margin: 0 auto 20px;
+  line-height: 1.8;
+  color: #333;
+}
+
+
+.banner {
+  max-width: 100%;      
+  height: auto;         
+  display: block;
+  margin: 20px auto;    
+  border-radius: 10px;  
+}
+
+@media (max-width: 768px) {
+  .banner {
+    width: 90%;   /* takes most of the screen but not full */
+    height: auto;
+  }
+}
+
+
+
+
+
+.form-section {
+  margin-top: 40px;
+  background: #e6f0ff;
+  padding: 25px;
+  border-radius: 10px;
+  display: inline-block;
+  text-align: left;
+}
+
+.form-section h3 {
+  color: #004080;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+select, textarea, input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #004080;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #003060;
+}
+
+
+.admin-login {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.login-box {
+  background: #ffffff;
+  padding: 20px;
+  border: 2px solid #004080;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.login-box h3 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+
+#recentSection {
+  margin-top: 40px;
+  padding: 20px;
+  background: #fff3cd;
+  border-radius: 10px;
+}
+
+table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #333;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #004080;
+  color: white;
+}
+
+td button {
+  background: red;
+  padding: 5px 10px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
